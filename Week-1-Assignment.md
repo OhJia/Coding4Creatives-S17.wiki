@@ -9,8 +9,8 @@
   * [From traditional to digital - the modern creative director](http://thebitchwhocodes.com/2013/10/18/from-traditional-to-digital-the-modern-creative-director/)
   * [Hackers and Painters](http://www.paulgraham.com/hp.html) by Paul Graham
   * [Artists are hackers](https://www.youtube.com/watch?v=2DSe4o45i3o
-) talk by Evan Roth 
-  * [Basic unix commands](https://www.wired.com/2010/02/learn_enough_unix_for_your_resume/#Basic_Commands) - Briefly look over. We'll be using the command line for pushing files to Github and running simpleHTTPserver in this class. Nothing too fancy; just the basics. Get familiar, at the very least, with the commands `ls`, `cd`, and `mkdir`.
+) talk  
+  * [Basic unix commands](https://www.wired.com/2010/02/learn_enough_unix_for_your_resume/#Basic_Commands) - Briefly go over. We'll be using the command line for pushing files to Github and running simpleHTTPserver in this class. Nothing too fancy; just the basics. Get familiar, at the very least, with the commands `ls`, `cd`, and `mkdir`.
 
 
 ### Resources
