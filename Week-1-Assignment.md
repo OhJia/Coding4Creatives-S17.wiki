@@ -11,6 +11,8 @@
   * [Hackers and Painters](http://www.paulgraham.com/hp.html) by Paul Graham
   * [Artists are hackers](https://www.youtube.com/watch?v=2DSe4o45i3o
 ) talk by Evan Roth 
+
+
 ### Resources
 * [HTML Elements Reference](http://www.w3schools.com/html/html_elements.asp) (simple, w3schools)
 * [HTML Element Reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Element) (detailed, Mozilla)
