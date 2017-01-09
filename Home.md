@@ -13,7 +13,18 @@ Assignments are due **Tuesday 4pm**. As a technical course, it’s important tha
 * [CSS Cheat Sheet](https://makeawebsitehub.com/css3-mega-cheat-sheet/)
 * [CSSReference.io](http://cssreference.io/)
 
+**Using Github with terminal**
+* [Basic unix commands](https://www.wired.com/2010/02/learn_enough_unix_for_your_resume/#Basic_Commands) - Briefly go over. We'll be using the command line for pushing files to Github and running simpleHTTPserver in this class. Nothing too fancy; just the basics. Get familiar, at the very least, with the commands `ls`, `cd`, and `mkdir`.
+* [Github for beginners](https://www.youtube.com/watch?v=0fKg7e37bQE&feature=youtu.be)
+
 **Readings/videos**
+* [What is the internet?](https://www.youtube.com/watch?v=Dxcc6ycZ73M&feature=youtu.be)
+* [HTTP and HTML](https://www.youtube.com/watch?v=kBXQZMmiA4s&feature=youtu.be)
+* [From traditional to digital - the modern creative director](http://thebitchwhocodes.com/2013/10/18/from-traditional-to-digital-the-modern-creative-director/)
+* [Hackers and Painters](http://www.paulgraham.com/hp.html) by Paul Graham
+* [Artists are hackers](https://www.youtube.com/watch?v=2DSe4o45i3o
+) talk  
+  
 
 ## Student Github 
 * [Alessandra](https://github.com/alessandradivizia)
