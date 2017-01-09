@@ -5,6 +5,8 @@ This is where homework will be assigned. To see the assignment and instructions 
 Assignments are due **Tuesday 4pm**. As a technical course, it’s important that students learn by doing. Do not wait until Tuesday to start the assignment. Assignments will typically take 3-4 hours long and you may encounter bugs and issues that require asking questions or research. 
 
 ## Resources
+HTML/CSS
+* [Khan Academy](https://www.khanacademy.org/computing/computer-programming/html-css)
 
 ## Student Github 
 * [Alessandra](https://github.com/alessandradivizia)
