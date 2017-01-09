@@ -18,13 +18,13 @@ Assignments are due **Tuesday 4pm**. As a technical course, it’s important tha
 * [Github for beginners](https://www.youtube.com/watch?v=0fKg7e37bQE&feature=youtu.be)
 
 **Readings/videos**
-Technical
-* [What is the internet?](https://www.youtube.com/watch?v=Dxcc6ycZ73M&feature=youtu.be)
-* [HTTP and HTML](https://www.youtube.com/watch?v=kBXQZMmiA4s&feature=youtu.be)
-Creative/art
-* [From traditional to digital - the modern creative director](http://thebitchwhocodes.com/2013/10/18/from-traditional-to-digital-the-modern-creative-director/)
-* [Hackers and Painters](http://www.paulgraham.com/hp.html) by Paul Graham
-* [Artists are hackers](https://www.youtube.com/watch?v=2DSe4o45i3o
+* Technical
+  * [What is the internet?](https://www.youtube.com/watch?v=Dxcc6ycZ73M&feature=youtu.be)
+  * [HTTP and HTML](https://www.youtube.com/watch?v=kBXQZMmiA4s&feature=youtu.be)
+* Creative/art
+  * [From traditional to digital - the modern creative director](http://thebitchwhocodes.com/2013/10/18/from-traditional-to-digital-the-modern-creative-director/)
+  * [Hackers and Painters](http://www.paulgraham.com/hp.html) by Paul Graham
+  * [Artists are hackers](https://www.youtube.com/watch?v=2DSe4o45i3o
 ) talk  
   
 
