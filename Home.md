@@ -6,6 +6,7 @@ Assignments are due **Tuesday 4pm**. As a technical course, it’s important tha
 
 ## Student Github 
 * [Alessandra](https://github.com/alessandradivizia)
+* [Ana](https://github.com/anavicvic)
 * [Beverly](https://github.com/bbrown18)
 * [Daniel](https://github.com/danielmfeuer)
 * [Emma](https://github.com/Emmakasarsky)
