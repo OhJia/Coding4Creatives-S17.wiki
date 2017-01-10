@@ -10,6 +10,7 @@ Assignments are due **Tuesday 4pm**. As a technical course, it’s important tha
 * [Beverly](https://github.com/bbrown18)
 * [Daniel](https://github.com/danielmfeuer)
 * [Emma](https://github.com/Emmakasarsky)
+* [Juan](https://github.com/JMiguelNunez)
 * [Mariana](https://github.com/MarianaMora9)
 * [Matt](https://github.com/mkane1014)
 * [Ryan](https://github.com/rcerutti)
