@@ -21,5 +21,14 @@
 * [CSSReference.io](http://cssreference.io/)
 
 
-
+## Student Github 
+* [Alessandra](https://github.com/alessandradivizia)
+* [Ana](https://github.com/anavicvic)
+* [Beverly](https://github.com/bbrown18)
+* [Daniel](https://github.com/danielmfeuer)
+* [Emma](https://github.com/Emmakasarsky)
+* [Juan](https://github.com/JMiguelNunez)
+* [Mariana](https://github.com/MarianaMora9)
+* [Matt](https://github.com/mkane1014)
+* [Ryan](https://github.com/rcerutti)
 
