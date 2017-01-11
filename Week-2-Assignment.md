@@ -11,4 +11,5 @@
   * [Beginner’s guide to responsive web design](http://blog.teamtreehouse.com/beginners-guide-to-responsive-web-design)
 
 Resources
+* [Codepen](https://codepen.io/) Checkout the CSS projects for inspiration
 * [What is node.js](https://www.youtube.com/watch?v=pU9Q6oiQNd0)
