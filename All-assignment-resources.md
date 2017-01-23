@@ -19,7 +19,10 @@
 * [Basic unix commands](https://www.wired.com/2010/02/learn_enough_unix_for_your_resume/#Basic_Commands) - Briefly go over. We'll be using the command line for pushing files to Github and running simpleHTTPserver in this class. Nothing too fancy; just the basics. Get familiar, at the very least, with the commands `ls`, `cd`, and `mkdir`.
 * [Github for beginners](https://www.youtube.com/watch?v=0fKg7e37bQE&feature=youtu.be)
 
-**Readings/videos**
+**Setting up simple HTTP server**
+* [simple HTTP server](https://github.com/processing/p5.js/wiki/Local-server) use the steps under node
+
+## Readings/videos
 * Technical
   * [What is the internet?](https://www.youtube.com/watch?v=Dxcc6ycZ73M&feature=youtu.be)
   * [HTTP and HTML](https://www.youtube.com/watch?v=kBXQZMmiA4s&feature=youtu.be)
