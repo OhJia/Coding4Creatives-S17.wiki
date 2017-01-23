@@ -4,6 +4,17 @@
 * Group 3
 * Group 4
 
+* Alessandra
+* Ana
+* Beverly
+* Bidane
+* Daniel
+* Emma
+* Juan
+* Mariana
+* Matt
+* Ryan
+
 ## Schedule
 
 * Week 6 (2/7): mobile & sensors
