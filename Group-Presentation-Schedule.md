@@ -1,3 +1,11 @@
+## Groups
+* Group 1
+* Group 2
+* Group 3
+* Group 4
+
+## Schedule
+
 * Week 6 (2/7): mobile & sensors
 
 * Week 7 (2/14): physical computing & wearables
@@ -6,5 +14,5 @@
 
 * Week 9 (2/28): augmented reality & virtual reality
 
-## Groups
+
 
