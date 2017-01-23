@@ -17,6 +17,8 @@
 * Matt
 * Ryan
 
+[Random team generator](https://www.randomlists.com)
+
 ## Schedule
 
 * Week 6 (2/7): mobile & sensors
