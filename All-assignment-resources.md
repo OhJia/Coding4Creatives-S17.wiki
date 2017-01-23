@@ -6,6 +6,8 @@
 * [HTML Cheat Sheet](http://www.simplehtmlguide.com/cheatsheet.php)
 * [CSS Cheat Sheet](https://makeawebsitehub.com/css3-mega-cheat-sheet/)
 * [CSSReference.io](http://cssreference.io/)
+* [Bootstrap CSS](http://getbootstrap.com/css/)
+* [Bootstrap CSS example code](https://github.com/OhJia/Coding4Creatives-S17/tree/master/Example_bootstrapcss)
 
 **JavaScript**
 * [Codepen](https://codepen.io/) Code snippets for front-end inspiration
