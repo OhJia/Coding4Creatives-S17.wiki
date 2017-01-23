@@ -22,6 +22,8 @@
 **Setting up simple HTTP server**
 * [simple HTTP server](https://github.com/processing/p5.js/wiki/Local-server) use the steps under node
 
+
+
 ## Readings/videos
 * Technical
   * [What is the internet?](https://www.youtube.com/watch?v=Dxcc6ycZ73M&feature=youtu.be)
