@@ -5,3 +5,6 @@
 * Week 8 (2/21): bots & artificial intelligence 
 
 * Week 9 (2/28): augmented reality & virtual reality
+
+## Groups
+
