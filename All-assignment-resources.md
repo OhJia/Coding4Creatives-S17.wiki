@@ -12,6 +12,9 @@
 **JavaScript**
 * [Codepen](https://codepen.io/) Code snippets for front-end inspiration
 
+**JavaScript: p5.js**
+* [What is p5.js](https://www.youtube.com/watch?v=8j0UDiN7my4&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=1)
+
 **Using Github with terminal**
 * [Basic unix commands](https://www.wired.com/2010/02/learn_enough_unix_for_your_resume/#Basic_Commands) - Briefly go over. We'll be using the command line for pushing files to Github and running simpleHTTPserver in this class. Nothing too fancy; just the basics. Get familiar, at the very least, with the commands `ls`, `cd`, and `mkdir`.
 * [Github for beginners](https://www.youtube.com/watch?v=0fKg7e37bQE&feature=youtu.be)
