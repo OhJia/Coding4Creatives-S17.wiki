@@ -21,9 +21,16 @@
   * [What is the internet?](https://www.youtube.com/watch?v=Dxcc6ycZ73M&feature=youtu.be)
   * [HTTP and HTML](https://www.youtube.com/watch?v=kBXQZMmiA4s&feature=youtu.be)
   * [What is node.js](https://www.youtube.com/watch?v=pU9Q6oiQNd0)
+  * [Developer Tools & Vanilla Ice Cream](http://www.dontfeartheinternet.com/03-the-browser/)
+  * [The Document Object Model](http://eloquentjavascript.net/13_dom.html) (from Eloquent JavaScript)
 * Creative/art
   * [From traditional to digital - the modern creative director](http://thebitchwhocodes.com/2013/10/18/from-traditional-to-digital-the-modern-creative-director/)
   * [Hackers and Painters](http://www.paulgraham.com/hp.html) by Paul Graham
   * [Artists are hackers](https://www.youtube.com/watch?v=2DSe4o45i3o
 ) talk  
+* Web design/development
+  * [Web design is now completely boring](http://thenextweb.com/opinion/2015/09/23/zzzzzz/)
+  * [Every website looks the same, and that’s ok](http://www.webdesignerdepot.com/2015/10/every-website-looks-the-same-and-thats-ok/)
+  * [Front end Design](http://bradfrost.com/blog/post/frontend-design/)
+  * [Beginner’s guide to responsive web design](http://blog.teamtreehouse.com/beginners-guide-to-responsive-web-design)
   
