@@ -17,7 +17,7 @@
 * Matt
 * Ryan
 
-[Random team generator](https://www.randomlists.com)
+[Random team generator](https://www.randomlists.com/team-generator)
 
 ## Schedule & topics
 
