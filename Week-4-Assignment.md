@@ -7,6 +7,8 @@
     * Create a sketch using shapes and colors (stroke, fill, color, background, transparency)
     * Create your own variables
     * Experiment with variables `mouseX` and `mouseY`, and function `mousePressed()` 
+  * Push your files to Week 4 in your coding-for-creatives-class repository ([like this]())
+    * Review: commands for updating and syncing your repository is in [Week 2 presentation slide 2](https://docs.google.com/presentation/d/1VvxyKEgnOIgHy49FrNHtehR61WySKwktoK9XeL3F7QU/edit#slide=id.g1b64dbe6b7_1_211)
 
 Resources
 * [p5.js getting started](http://p5js.org/get-started/)
