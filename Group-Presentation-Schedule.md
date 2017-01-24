@@ -2,6 +2,7 @@
 * Group 1
 * Group 2
 * Group 3
+* Group 4
 
 ***
 
@@ -18,19 +19,15 @@
 
 [Random team generator](https://www.randomlists.com)
 
-## Schedule
+## Schedule & topics
 
-* Week 6 (2/7)
+* Week 6 (2/7): mobile & sensors
 
-* Week 7 (2/14)
+* Week 7 (2/14): bots & artificial intelligence
 
-* Week 8 (2/21) 
+* Week 8 (2/21): physical computing & wearables
 
-## Topics 
+* Week 9 (2/28): augmented reality & virtual reality
 
-* augmented reality & virtual reality
-* mobile & sensors
-* physical computing & wearables
-* bots & artificial intelligence
 
 
