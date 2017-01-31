@@ -2,7 +2,7 @@
   * [3.1](https://www.youtube.com/watch?v=1Osb_iGDdjk&index=10&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA), [3.2](https://www.youtube.com/watch?v=LO3Awjn_gyU&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=11), [3.3](https://www.youtube.com/watch?v=r2S7j54I68c&index=12&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA), [3.4](https://www.youtube.com/watch?v=Rk-_syQluvc&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=13), [4.1](https://www.youtube.com/watch?v=cnRD9o6odjk&index=14&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA), [4.2](https://www.youtube.com/watch?v=1c1_TMdf8b8&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=15)
 * Coding:
   * Work in teams of twos. Design your version of the bouncing ball sketch. 
-  * Push your files to **Week 5** folder in your **coding-for-creatives-class** repository ([example](https://github.com/OhJia/Coding-for-creatives-class/tree/master/Week%204))
+  * Push your files to **Week 5** folder in your **coding-for-creatives-class** repository ([example](https://github.com/OhJia/Coding-for-creatives-class/tree/master/Week%205))
     * (Github/terminal Review: commands for updating and syncing your repository is in [Week 2 presentation slide 2](https://docs.google.com/presentation/d/1VvxyKEgnOIgHy49FrNHtehR61WySKwktoK9XeL3F7QU/edit#slide=id.g1b64dbe6b7_1_211))
 
 Resources
