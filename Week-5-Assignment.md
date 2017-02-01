@@ -4,6 +4,7 @@
   * Design and build your version of the bouncing ball sketch. ([bouncing ball example](https://ohjia.github.io/Coding-for-creatives-class/Week%205/)) Present your sketch next week.
   * Push your files to **Week 5** folder in your **coding-for-creatives-class** repository ([example](https://github.com/OhJia/Coding-for-creatives-class/tree/master/Week%205))
     * (Github/terminal Review: commands for updating and syncing your repository is in [Week 2 presentation slide 2](https://docs.google.com/presentation/d/1VvxyKEgnOIgHy49FrNHtehR61WySKwktoK9XeL3F7QU/edit#slide=id.g1b64dbe6b7_1_211))
+* Start to brainstorm your [final project](https://github.com/OhJia/Coding4Creatives-S17/wiki/Final-project) idea. Be prepared to talk about it next week in class. 
 
 Resources
 * [p5.js getting started](http://p5js.org/get-started/)
