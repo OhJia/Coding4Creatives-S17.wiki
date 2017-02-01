@@ -13,6 +13,8 @@ Resources
 * [p5.js mobile examples](https://github.com/OhJia/p5MobileWebExample-master) (examples I showed in week 4 class) 
 * [Nature of code examples](https://github.com/shiffman/The-Nature-of-Code-Examples-p5.js/) 
 * [Nature of code book](http://natureofcode.com/book/)
+* [Head tracker JS implementation](https://github.com/OhJia/Coding4Creatives-S17/tree/master/Example_headtracker) | try in your web browser [here](https://ohjia.github.io/Coding4Creatives-S17/Example_headtracker)
+* [Face tracker JS implementation](https://github.com/OhJia/Coding4Creatives-S17/tree/master/Example_facetrackr) | try in your web browser [here](https://ohjia.github.io/Coding4Creatives-S17/Example_facetrackr)
 
 ## Student Github 
 * [Alessandra](https://github.com/alessandradivizia)
