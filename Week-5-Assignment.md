@@ -10,7 +10,7 @@ Resources
 * [p5.js getting started](http://p5js.org/get-started/)
 * [p5.js references](http://p5js.org/reference/)
 * [p5.js set up example code](https://github.com/OhJia/Coding4Creatives-S17/tree/master/Example_p5)
-* [p5.js mobile examples](https://github.com/OhJia/p5MobileWebExample-master) (examples I showed in class in week 4) 
+* [p5.js mobile examples](https://github.com/OhJia/p5MobileWebExample-master) (examples I showed in week 4 class) 
 * [Nature of code examples](https://github.com/shiffman/The-Nature-of-Code-Examples-p5.js/) 
 * [Nature of code book](http://natureofcode.com/book/)
 
