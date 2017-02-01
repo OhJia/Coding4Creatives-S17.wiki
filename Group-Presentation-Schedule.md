@@ -1,6 +1,6 @@
 Research and present (PPT optional) the following topic with your group.
 * What is this technology
-* Existing applications (projects, companies, etc built with this tech)
+* What are existing applications (projects, companies, etc built with this tech)
 * Your idea(s) for using this technology
 
 ## Schedule & topics
