@@ -10,7 +10,7 @@ Follow the strategy we talked about in class:
 * Implement the algorithm for each part individually. Use object-oriented programming for each part and use at least 2 classes of your own.  
 * Bring the smaller parts together in one program.
 
-* Present in class:
+Present in class:
   * Your concept and design process (hand drawn sketches, illustrator mockups, etc) 
   * Finished sketch 
   * Coding process: talk over your code
