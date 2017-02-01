@@ -22,4 +22,4 @@ A web project using HTML + CSS that is inspired by the concepts we've covered th
   * Finished site/app 
   * Coding process: talk over your code
 
-BONUS: use another JS library in your code. 
+## BONUS: use another JS library in your code. 
