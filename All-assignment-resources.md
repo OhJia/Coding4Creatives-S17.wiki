@@ -13,8 +13,14 @@
 * [Codepen](https://codepen.io/) Code snippets for front-end inspiration
 
 **JavaScript: p5.js**
+p5.js examples we went over in class are in the [class repo](https://github.com/OhJia/Coding4Creatives-S17).
 * [What is p5.js](https://www.youtube.com/watch?v=8j0UDiN7my4&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=1) (videos)
 * [p5.js references](http://p5js.org/reference/)
+* [p5.js getting started](http://p5js.org/get-started/)
+* [p5.js set up example code](https://github.com/OhJia/Coding4Creatives-S17/tree/master/Example_p5)
+* [p5.js mobile examples](https://github.com/OhJia/p5MobileWebExample-master) (examples I showed in class in week 4) 
+* [Nature of code examples](https://github.com/shiffman/The-Nature-of-Code-Examples-p5.js/) 
+* [Nature of code book](http://natureofcode.com/book/)
 
 **Using Github with terminal**
 * [Basic unix commands](https://www.wired.com/2010/02/learn_enough_unix_for_your_resume/#Basic_Commands) - Briefly go over. We'll be using the command line for pushing files to Github and running simpleHTTPserver in this class. Nothing too fancy; just the basics. Get familiar, at the very least, with the commands `ls`, `cd`, and `mkdir`.
