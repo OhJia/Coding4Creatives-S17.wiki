@@ -1,4 +1,4 @@
-FINAL PROJECT due in class Tues 3/7:
+FINAL PROJECT due in class Tues 3/7: I'm grading it based on the idea/design, how you think about tackling it with code, and your effort implementing it.
 
 Select one option, work alone or as a group of 2.
 
