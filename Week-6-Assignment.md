@@ -5,7 +5,7 @@
     * functions, object, array
   * Push your files to **Week 6** folder in your **coding-for-creatives-class** repository ([example](https://github.com/OhJia/Coding-for-creatives-class/tree/master/Week%205))
     * (Github/terminal Review: commands for updating and syncing your repository is in [Week 2 presentation slide 2](https://docs.google.com/presentation/d/1VvxyKEgnOIgHy49FrNHtehR61WySKwktoK9XeL3F7QU/edit#slide=id.g1b64dbe6b7_1_211))
-* Finalize your [final project](https://github.com/OhJia/Coding4Creatives-S17/wiki/Final-project) idea. Present your idea and sketch next week in class. 
+* Finalize your [final project](https://github.com/OhJia/Coding4Creatives-S17/wiki/Final-project) idea. Present your idea (show visual sketches or mockups for your idea) next week in class. 
 
 Resources
 * [p5.js getting started](http://p5js.org/get-started/)
