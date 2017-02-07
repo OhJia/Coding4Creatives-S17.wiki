@@ -16,10 +16,10 @@ Project inspirations
   * [JS font](http://itpblog.evejweinberg.com/Homework/hello/) and other [student projects](http://itp.evejweinberg.com/a/) (WIP) by Eve Weinberg
   * Generative audio: [web audio synth](http://www.tranzfuse.com/jamnastik/), and [web audio synth 2](http://beepjs.com/) (keyboard)
   * Interactive web page (scroll down, find the little blue guy to see the interactions. Also good read about backend coding for when you have a lot of time): Bloomberg [What is code](https://www.bloomberg.com/graphics/2015-paul-ford-what-is-code/) by Paul Ford 
-    * Other [Webby 2016 winners]()
-  * [Post the Met]() by Tega Brain
-  * [Anxiety box]() by Paul Ford
-  * Not browser based: [Lexus trace your road]() by FakeLove, and [Paint with your feet]() for Nike by YesYesNo
+    * Other [Webby 2016 winners](http://webbyawards.com/winners/2016/)
+  * [Post the Met](http://tegabrain.com/Post-the-Met) by Tega Brain
+  * [Anxiety box](http://anxietybox.com/) by Paul Ford
+  * Not browser based: [Lexus trace your road](http://fakelove.tv/work/lexus-trace-your-road) by FakeLove, and [Paint with your feet](http://www.yesyesno.com/nike-collab-paint-with-your-feet/) for Nike by YesYesNo
 
 ## Resources
 **HTML/CSS**
