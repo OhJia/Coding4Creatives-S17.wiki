@@ -21,6 +21,12 @@ Project inspirations
   * [Anxiety box](http://anxietybox.com/) by Paul Ford
   * Not browser based: [Lexus trace your road](http://fakelove.tv/work/lexus-trace-your-road) by FakeLove, and [Paint with your feet](http://www.yesyesno.com/nike-collab-paint-with-your-feet/) for Nike by YesYesNo
 
+Bots/AI
+* [Kuri](https://www.youtube.com/watch?v=spWA04YqkIg) 
+* [Neural Net video art](http://thecreatorsproject.vice.com/blog/neural-networks-style-transfer-video-art-chewy-wu?utm_source=tcptwitterus)
+- [AI experiments with Google](https://aiexperiments.withgoogle.com/)
+- AI experiments with Google: [Quick Draw](https://aiexperiments.withgoogle.com/quick-draw)
+
 ## Resources
 **HTML/CSS**
 * [Khan Academy](https://www.khanacademy.org/computing/computer-programming/html-css)
