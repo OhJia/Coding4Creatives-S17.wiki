@@ -58,7 +58,8 @@ p5.js examples we went over in class are in the [class repo](https://github.com/
 **Setting up simple HTTP server**
 * [simple HTTP server](https://github.com/processing/p5.js/wiki/Local-server) use the steps under node
 
-
+**Sharing code**
+* [github gist](https://gist.github.com/)
 
 ## Readings/videos
 * Technical
