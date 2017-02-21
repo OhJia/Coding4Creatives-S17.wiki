@@ -21,11 +21,18 @@ Project inspirations
   * [Anxiety box](http://anxietybox.com/) by Paul Ford
   * Not browser based: [Lexus trace your road](http://fakelove.tv/work/lexus-trace-your-road) by FakeLove, and [Paint with your feet](http://www.yesyesno.com/nike-collab-paint-with-your-feet/) for Nike by YesYesNo
 
-Bots/AI
+Bots & AI
 * [Kuri](https://www.youtube.com/watch?v=spWA04YqkIg) 
 * [Neural Net video art](http://thecreatorsproject.vice.com/blog/neural-networks-style-transfer-video-art-chewy-wu?utm_source=tcptwitterus)
-- [AI experiments with Google](https://aiexperiments.withgoogle.com/)
-- AI experiments with Google: [Quick Draw](https://aiexperiments.withgoogle.com/quick-draw)
+* [AI experiments with Google](https://aiexperiments.withgoogle.com/)
+* AI experiments with Google: [Quick Draw](https://aiexperiments.withgoogle.com/quick-draw)
+
+Physical computing & wearables
+* [Talking shoe](http://www.yesyesno.com/talking-shoe/) by Yes Yes No
+* [Drink up fountain](http://www.yesyesno.com/drink-up-fountain/) by Yes Yes No
+* [Moov Now](https://welcome.moov.cc/moovnow/)
+* [Smart Hoodie](http://mashable.com/2014/06/09/smart-hoodie/#waF9RfbLdiqC) by Alina Balean
+* [Chasing Sun Flower Pot](https://creators.vice.com/en_us/article/mobile-flower-pot-lets-plants-find-their-own-sunlight) by Xiaolong Mu
 
 ## Resources
 **HTML/CSS**
