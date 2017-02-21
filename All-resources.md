@@ -33,8 +33,9 @@ Physical computing & wearables
 * [Moov Now](https://welcome.moov.cc/moovnow/)
 * [Smart Hoodie](http://mashable.com/2014/06/09/smart-hoodie/#waF9RfbLdiqC) by Alina Balean
 * [Chasing Sun Flower Pot](https://creators.vice.com/en_us/article/mobile-flower-pot-lets-plants-find-their-own-sunlight) by Xiaolong Mu
+* [MaKey MaKey](https://www.kickstarter.com/projects/joylabz/makey-makey-an-invention-kit-for-everyone)
 
-## Resources
+## Technical Resources
 **HTML/CSS**
 * [Khan Academy](https://www.khanacademy.org/computing/computer-programming/html-css)
 * [HTML Elements Reference](http://www.w3schools.com/html/html_elements.asp) (simple, w3schools)
@@ -67,6 +68,11 @@ p5.js examples we went over in class are in the [class repo](https://github.com/
 
 **Sharing code**
 * [github gist](https://gist.github.com/)
+
+**Physical computing**
+* [Arduino](https://www.arduino.cc/)
+* [Adafruit: Internet of things for makers](https://www.adafruit.com/?gclid=COCph8uPotICFZOIswodXw8DTA)
+
 
 ## Readings/videos
 * Technical
