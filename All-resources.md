@@ -1,4 +1,14 @@
 ## Creative tech examples
+
+**Sites**
+  * [Bees & Bombs](https://beesandbombs.tumblr.com/) gifs/animations made mostly with code
+  * [Eyeo Festival](http://eyeofestival.com/) Creative tech conference
+  * [The Creators Project](https://creators.vice.com/en_us)
+  * [Creative Applications](http://www.creativeapplications.net/)
+  * [r/CreativeCoding](https://www.reddit.com/r/creativecoding/)
+  * [Chrome Experiments](https://www.chromeexperiments.com/) 
+
+**Projects**
   * [3D graffiti sculptures by Evan Roth](http://www.designboom.com/art/evan-roth-3d-graffiti-sculptures/)
   * [Shaved Bieber browser extension by Greg Leuch](http://fffff.at/shaved-bieber/)
   * [MoMA Talk to Me exhibition](https://www.moma.org/interactives/exhibitions/2011/talktome/)
@@ -9,8 +19,6 @@
   * [Wayback WiFi](http://fromjia.com/projects/wayback/)
   * [Chrome Experiments](https://www.chromeexperiments.com/)
   * [Codedoodles](http://codedoodl.es/)
-
-Project inspirations
   * [Racer game in chrome browser](https://www.youtube.com/watch?v=KOCM9_qGccY) 
   * [Generative typography](http://generativetypography.com/) by Kyuha Shim
   * [JS font](http://itpblog.evejweinberg.com/Homework/hello/) and other [student projects](http://itp.evejweinberg.com/a/) (WIP) by Eve Weinberg
