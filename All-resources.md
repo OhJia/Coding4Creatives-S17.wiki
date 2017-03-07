@@ -47,6 +47,7 @@ Physical computing & wearables
 * [Bootstrap CSS example code](https://github.com/OhJia/Coding4Creatives-S17/tree/master/Example_bootstrapcss)
 
 **JavaScript**
+* [Eloquent JavaScript](http://eloquentjavascript.net)
 * [Codepen](https://codepen.io/) Code snippets for front-end inspiration
 
 **JavaScript: p5.js**
@@ -62,6 +63,9 @@ p5.js examples we went over in class are in the [class repo](https://github.com/
 **Using Github with terminal**
 * [Basic unix commands](https://www.wired.com/2010/02/learn_enough_unix_for_your_resume/#Basic_Commands) - Briefly go over. We'll be using the command line for pushing files to Github and running simpleHTTPserver in this class. Nothing too fancy; just the basics. Get familiar, at the very least, with the commands `ls`, `cd`, and `mkdir`.
 * [Github for beginners](https://www.youtube.com/watch?v=0fKg7e37bQE&feature=youtu.be)
+
+**Hosting static site**
+* [Github pages](https://pages.github.com/)
 
 **Setting up simple HTTP server**
 * [simple HTTP server](https://github.com/processing/p5.js/wiki/Local-server) use the steps under node
