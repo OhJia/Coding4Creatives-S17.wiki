@@ -43,6 +43,9 @@ Physical computing & wearables
 * [Chasing Sun Flower Pot](https://creators.vice.com/en_us/article/mobile-flower-pot-lets-plants-find-their-own-sunlight) by Xiaolong Mu
 * [MaKey MaKey](https://www.kickstarter.com/projects/joylabz/makey-makey-an-invention-kit-for-everyone)
 
+Virtual reality
+* [with.in](http://with.in/): [Chris Milk](http://milk.co/)'s startup
+
 ## Technical Resources
 **HTML/CSS**
 * [Khan Academy](https://www.khanacademy.org/computing/computer-programming/html-css)
